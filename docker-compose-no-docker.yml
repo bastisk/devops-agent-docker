@@ -1,0 +1,11 @@
+services:
+  vsts-agent:
+    image: bastisk/vsts-agent:${AGENT_NAME}
+    environment:
+      AGENT_NAME: ${AGENT_NAME}
+      AGENT_PAT: ${AGENT_PAT}
+      AGENT_ENDPOINT: ${AGENT_ENDPOINT}
+      AGENT_POOL: ${AGENT_POOL}
+      AGENT_VERSION: ${AGENT_VERSION}
+      AGENT_WORKFOLDER: ${AGENT_WORKFOLDER}
+    restart: always

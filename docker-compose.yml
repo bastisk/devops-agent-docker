@@ -1,0 +1,15 @@
+services:
+  vsts-agent:
+    image: bastisk/vsts-agent:${AGENT_NAME}
+    group_add:
+      - ${DOCKER_GROUP_ID}
+    environment:
+      AGENT_NAME: ${AGENT_NAME}
+      AGENT_PAT: ${AGENT_PAT}
+      AGENT_ENDPOINT: ${AGENT_ENDPOINT}
+      AGENT_POOL: ${AGENT_POOL}
+      AGENT_VERSION: ${AGENT_VERSION}
+      AGENT_WORKFOLDER: ${AGENT_WORKFOLDER}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    restart: always
