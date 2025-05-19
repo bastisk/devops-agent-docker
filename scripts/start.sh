@@ -1,6 +1,6 @@
 # !/bin/bash
 
-wget "https://vstsagentpackage.azureedge.net/agent/$AGENT_VERSION/vsts-agent-linux-x64-$AGENT_VERSION.tar.gz"
+wget "https://download.agent.dev.azure.com/agent/$AGENT_VERSION/vsts-agent-linux-x64-$AGENT_VERSION.tar.gz"
 mkdir agent-$AGENT_VERSION
 tar xzf vsts-agent-linux-x64-$AGENT_VERSION.tar.gz -C agent-$AGENT_VERSION
 cd agent-$AGENT_VERSION
