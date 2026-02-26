@@ -1,0 +1,1 @@
+docker-compose -f docker-compose-no-docker.yml up -d
