@@ -1,6 +1,6 @@
 services:
   vsts-agent:
-    image: bastisk/vsts-agent:${AGENT_NAME}
+    image: vsts-agent-local:${AGENT_VERSION}
     group_add:
       - ${DOCKER_GROUP_ID}
     environment:

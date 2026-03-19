@@ -1,6 +1,6 @@
 services:
   vsts-agent:
-    image: bastisk/vsts-agent:${AGENT_NAME}
+    image: vsts-agent-local:${AGENT_VERSION}
     environment:
       AGENT_NAME: ${AGENT_NAME}
       AGENT_PAT: ${AGENT_PAT}
